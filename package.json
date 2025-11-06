@@ -1,8 +1,11 @@
 {
   "name": "am-theme",
   "displayName": "AM Theme",
-  "description": "",
-  "version": "0.0.1",
+  "publisher": "madchief-dev",
+  "description": "Simple, minimalistic dark themes for Visual Studio Code",
+  "version": "0.0.4",
+  "icon": "icon.png",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.105.0"
   },
@@ -14,8 +17,17 @@
       {
         "label": "AM Theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/AM Theme-color-theme.json"
+        "path": "./themes/AM Theme.json"
+      },
+      {
+        "label": "AM Theme Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/AM Midnight Theme.json"
       }
     ]
+  },
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/moizx1/vscode-extensions.git"
   }
 }

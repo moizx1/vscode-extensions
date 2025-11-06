@@ -1,16 +1,31 @@
-# am-theme README
+# AM Theme
 
-## Working with Markdown
+A simple, minimal dark theme for Visual Studio Code.
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+## Features
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+* **AM Theme**: A balanced dark theme.
+* **AM Theme Midnight**: A deeper, darker variant for low-light environments.
 
-## For more information
+## Installation
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+1. Install via the VS Code Marketplace by searching for `AM Theme`.
+2. Or use the command:
+   ```bash
+   code --install-extension madchief-dev.am-theme
+   ```
 
-**Enjoy!**
+## Usage
+
+1. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`)
+2. Search for **Color Theme** and select either:
+   - **AM Theme**
+   - **AM Theme Midnight**
+
+## License
+
+MIT License.
+
+## Repository
+
+https://github.com/moizx1/vscode-extensions
